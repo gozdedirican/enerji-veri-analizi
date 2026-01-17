@@ -1,3 +1,4 @@
+> This project demonstrates an end-to-end data analysis workflow using real-world energy data.
 # Energy Consumption and Payment Behavior Analysis
 
 This project analyzes electricity consumption and payment behavior data provided within the scope of
